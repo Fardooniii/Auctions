@@ -1,6 +1,6 @@
 # Commerce – Online Auction Web App
 
-Commerce is an **online auction web application** built with **Django, Python, JavaScript, HTML, and CSS** as part of **:contentReference[oaicite:0]{index=0}**. It allows users to create auction listings, place bids, add comments, and manage a personal watchlist. Users can browse active listings by category and interact with auctions in real-time.
+Commerce is an **online auction web application** built with **Django, Python, JavaScript, HTML, and CSS**. It allows users to create auction listings, place bids, add comments, and manage a personal watchlist. Users can browse active listings by category and interact with auctions in real-time.
 
 Once signed in, users can:  
 - **Create new auction listings** with a title, description, starting bid, optional image, and optional category.  
