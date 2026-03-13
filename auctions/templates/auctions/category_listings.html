@@ -1,0 +1,18 @@
+{% extends "auctions/layout.html" %}
+
+{% block body %}
+<h2>Listings in {{ category.name }}</h2>
+
+{% if listings %}
+    <ul>
+    {% for listing in listings %}
+        <li>
+            <a href="{% url 'listing_page' listing.id %}">{{ listing.title }}</a> - ${{ listing.current_price }}
+        </li>
+    {% endfor %}
+    </ul>
+{% else %}
+    <p>No active listings in this category.</p>
+{% endif %}
+
+{% endblock %}
